@@ -12,3 +12,8 @@ add_action( 'after_setup_theme', function () {
 
 // Ohne das Plugin "ICS Calendar" soll kein Shortcode-Rohtext auf der Startseite stehen.
 add_action('init',function(){if(!shortcode_exists('ics_calendar')){add_shortcode('ics_calendar','__return_empty_string');}},99);
+
+// Bildpfade unabhängig vom Ordnernamen des Themes (z. B. bei Installation über Git Updater).
+add_filter( 'render_block', function ( $content ) {
+	return str_replace( '/wp-content/themes/bodhipath-dortmund/', trailingslashit( get_template_directory_uri() ), $content );
+}, 20 );
