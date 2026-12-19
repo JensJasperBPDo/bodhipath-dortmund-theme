@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Blockbasiertes Theme für die Website von Bodhi Path Dortmund (Entwurf, KI-unterstützt erstellt).
-Version: 0.3.2
+Version: 0.3.3
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,7 +33,7 @@ h1,h2,h3{color:#1F2A33}
 .bp-hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:40px;padding-bottom:64px}
 .bp-hero>.bp-col{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px}
 .bp-hero>.bp-pic{flex:1 1 380px;min-width:0}
-.bp-hero h1{font-size:56px;font-weight:400;line-height:1.1;margin:0}
+.bp-hero h1{font-size:44px;font-weight:400;line-height:1.1;margin:0}
 .bp-lead{font-size:19px;line-height:1.6;color:#3F4D58;max-width:520px;margin:0}
 .bp-pic img,.bp-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block}
 .bp-pic,.bp-photo{margin:0}
@@ -90,7 +90,7 @@ h1,h2,h3{color:#1F2A33}
  .bp-header{padding:8px 16px}
  .bp-header .wp-block-image img{width:150px}
  .bp-hero{padding-top:24px;gap:24px}
- .bp-hero h1{font-size:34px}
+ .bp-hero h1{font-size:30px}
  .bp-section h2,.bp-tint h2,.bp-about h2{font-size:28px}
  .bp-page h1{font-size:30px}
 }
