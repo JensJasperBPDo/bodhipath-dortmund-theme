@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Blockbasiertes Theme für die Website von Bodhi Path Dortmund (Entwurf, KI-unterstützt erstellt).
-Version: 0.3.1
+Version: 0.3.2
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -140,7 +140,10 @@ h1,h2,h3{color:#1F2A33}
 .bp-table th{background:#E4ECF2;text-align:left;font-weight:600;padding:14px 16px;border-bottom:1px solid #D3DEE7}
 .bp-table td{padding:14px 16px;border-bottom:1px solid #E4ECF2;vertical-align:top;color:#3F4D58}
 .bp-table tbody tr:last-child td{border-bottom:0}
-.bp-postrow{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;padding:14px 4px;border-bottom:1px solid #D3DEE7;background:#fff}
+.bp-postrow{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:flex-start;text-align:left;width:100%;box-sizing:border-box;padding:14px 4px;border-bottom:1px solid #D3DEE7;background:#fff}
+.wp-block-post-content .wp-block-query{text-align:left;width:100%}
+.wp-block-post-content .wp-block-post-template{list-style:none;margin:0;padding:0;display:block;text-align:left}
+.wp-block-post-content .wp-block-post-template>li{margin:0;padding:0;text-align:left}
 .bp-postrow .wp-block-post-date{font-size:14px;color:#566673;min-width:92px}
 .bp-postrow .wp-block-post-title{font-size:16px;font-weight:500;margin:0}
 .bp-postrow .wp-block-post-title a{text-decoration:none}
