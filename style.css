@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Blockbasiertes Theme für die Website von Bodhi Path Dortmund (Entwurf, KI-unterstützt erstellt).
-Version: 0.3.5
+Version: 0.3.6
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -272,3 +272,14 @@ h1,h2,h3{color:#1F2A33}
 @media (max-width:700px){#termine{scroll-margin-top:16px}}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Handymenü als Klappleiste unter der Kopfzeile (statt Vollbild) */
+@media (max-width:599px){
+ .bp-header{position:relative}
+ .bp-header .wp-block-navigation__responsive-container.is-menu-open{position:absolute;top:100%;bottom:auto;left:0;right:0;height:auto;max-height:80vh;overflow:auto;background:#fff;box-shadow:0 8px 16px rgba(31,42,51,.15);border-top:1px solid #DCE3EA;z-index:100;padding:0}
+ .bp-header .is-menu-open .wp-block-navigation__responsive-dialog{padding:0}
+ .bp-header .is-menu-open .wp-block-navigation__responsive-container-content{padding:8px 24px 16px}
+ .bp-header .is-menu-open .wp-block-navigation__container{width:100%;gap:0;align-items:stretch}
+ .bp-header .is-menu-open .wp-block-navigation-item{width:100%}
+ .bp-header .is-menu-open .wp-block-navigation-item a{display:block;width:100%;padding:14px 4px;font-size:17px;border-bottom:1px solid #E6EBF0;box-sizing:border-box}
+}
